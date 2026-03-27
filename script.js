@@ -11,22 +11,38 @@ const mockData = {
 
     skills: [
         { name: "Node.js", level: 85, category: "שרת אחורי" },
+        { name: "Multithreading", level: 78, category: "שרת אחורי" },
         { name: "Python", level: 88, category: "שרת אחורי" },
         { name: "JavaScript", level: 92, category: "שפת תכנות" },
-        { name: "CSS", level: 67, category: "שפת תכנות" },
+        { name: "CSS", level: 87, category: "שפת תכנות" },
         { name: "Html", level: 97, category: "שפת תכנות" },
-        { name: "AWS", level: 75, category: "ענן" },
-        { name: "GitHub", level: 88, category: "כלים" }
+        { name: "C#", level: 77, category: "שפת תכנות" },
+        { name: "Java", level: 87, category: "שפת תכנות" },
+        { name: "AWS", level: 68, category: "ענן" },
+        { name: "MySQL", level: 75, category: "ענן" },
+        { name: "Redis", level: 78, category: "ענן" },
+        { name: "GitHub", level: 88, category: "כלים" },
+        { name: "NMS", level: 78, category: "כלים" },
+        { name: "Packets", level: 80, category: "כלים" },   
+        { name: "Git", level: 81, category: "כלים" }
     ],
 
     projects: [
         {
             id: 1,
-            title: "שרת מיינקראפט",
-            description: "שרת מיינקראפט ומשחקים כמו העולם של בובספוג ועוד",
+            title: "שרת המיינקראפט IsraLand",
+            description: "שרת מיינקראפט ומשחקים כמו סקיי מיינס ועוד",
             image: "logo.png",
-            technologies: [ "JAVA", "JS"],
+            technologies: [ "JAVA", "JS", "PaperMC"],
             youtubeUrl: "https://www.youtube.com/@MineCains",
+            status: "בתהליך"
+        },
+                {
+            id: 4,
+            title: "Plugin למיינקראפט",
+            description: "Plugin למיינקראפט שמוסיף פיצ'רים חדשים לשרת ",
+            image: "EG Plugin.png",
+            technologies: [ "JAVA", "Kotlin", "PaperMC"],
             status: "בתהליך"
         },
         {
@@ -44,7 +60,7 @@ const mockData = {
             title: "משחק סימולציה של טיסה",
             description: "משחק סימולצית טיסה עם AI PHYSICS שעשה את הטיסה ריאליסטית יותר",
             image: "RBX LOGO.png",
-            technologies: ["Code", "OpenAI API", "Roblox Studio"],
+            technologies: ["Code", "Lua", "Roblox Studio"],
             liveUrl: "https://example.com",
             status: "בתהליך"
         }
