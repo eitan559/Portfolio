@@ -43,6 +43,7 @@ const mockData = {
             description: "Plugin למיינקראפט שמוסיף פיצ'רים חדשים לשרת ",
             image: "EG Plugin.png",
             technologies: [ "JAVA", "Kotlin", "PaperMC"],
+            liveUrl: "https://eitan559.github.io/eg_plugin",
             status: "בתהליך"
         },
         {
